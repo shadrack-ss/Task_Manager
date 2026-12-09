@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: task-manager
+
+  profiles:
+    active: dev
+
+app:
+    task:
+      default-page-size: 10
+      maximum-page-size: 50
+      allow-task-deletion: true
